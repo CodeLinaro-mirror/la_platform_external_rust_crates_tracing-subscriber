@@ -1,5 +1,0 @@
-{
-  "device": true,
-  "run": true,
-  "features": "alloc,std,smallvec,parking_lot,fmt,registry"
-}
